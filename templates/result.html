@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Prediction Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container result-container">
+        <h1>📊 Weather Prediction Result</h1>
+        
+        <div class="prediction-result">
+            {% if prediction == 'Drizzle' %}
+                <span class="weather-icon">🌦️</span>
+            {% elif prediction == 'Rain' %}
+                <span class="weather-icon">🌧️</span>
+            {% elif prediction == 'Sun' %}
+                <span class="weather-icon">☀️</span>
+            {% elif prediction == 'Snow' %}
+                <span class="weather-icon">❄️</span>
+            {% elif prediction == 'Fog' %}
+                <span class="weather-icon">🌫️</span>
+            {% else %}
+                <span class="weather-icon">🌤️</span>
+            {% endif %}
+            
+            <div>The predicted weather category is:</div>
+            <div style="font-size: 1.8em; margin-top: 15px;"><strong>{{ prediction }}</strong></div>
+        </div>
+        
+        <a href="/" class="back-button">← Make Another Prediction</a>
+    </div>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Category Prediction</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+        }
+        form {
+            max-width: 400px;
+            margin: 0 auto;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+        }
+        input[type="number"] {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 10px;
+            box-sizing: border-box;
+        }
+        input[type="submit"] {
+            width: 100%;
+            padding: 10px;
+            background-color: #007bff;
+            color: #fff;
+            border: none;
+            cursor: pointer;
+        }
+        input[type="submit"]:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <h1>Weather Category Prediction</h1>
+    <form action="/" method="post">
+        <label for="precipitation">Precipitation (mm):</label>
+        <input type="number" id="precipitation" name="precipitation" step="any" required aria-label="Precipitation"><br>
+        <label for="temp_max">Maximum Temperature (°C):</label>
+        <input type="number" id="temp_max" name="temp_max" step="any" required aria-label="Maximum Temperature"><br>
+        <label for="temp_min">Minimum Temperature (°C):</label>
+        <input type="number" id="temp_min" name="temp_min" step="any" required aria-label="Minimum Temperature"><br>
+        <label for="wind">Wind Speed (m/s):</label>
+        <input type="number" id="wind" name="wind" step="any" required aria-label="Wind Speed"><br>
+        <input type="submit" value="Predict">
+    </form>
+</body>
+</html>
+

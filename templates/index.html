@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Category Prediction</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>🌤️ Weather Category Prediction</h1>
+        <form action="/" method="post">
+            <div class="form-group">
+                <label for="precipitation">💧 Precipitation (mm):</label>
+                <input type="number" id="precipitation" name="precipitation" step="0.01" placeholder="Enter precipitation in mm" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="temp_max">🌡️ Maximum Temperature (°C):</label>
+                <input type="number" id="temp_max" name="temp_max" step="0.1" placeholder="Enter max temperature" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="temp_min">❄️ Minimum Temperature (°C):</label>
+                <input type="number" id="temp_min" name="temp_min" step="0.1" placeholder="Enter min temperature" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="wind">💨 Wind Speed (m/s):</label>
+                <input type="number" id="wind" name="wind" step="0.1" placeholder="Enter wind speed" required>
+            </div>
+            
+            <input type="submit" value="🔮 Predict Weather">
+        </form>
+    </div>
+</body>
+</html>
